@@ -17,3 +17,4 @@ b. How to see the staged diff
 To view the differences between the staging area ↔ last commit, you must use:
 git diff --cached
 
+Working on branch exercise2
