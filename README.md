@@ -9,5 +9,11 @@ Branches & tags (pointers to commits).
 Configuration files (settings like username/email).
 Objects & references (where Git stores actual content and metadata).
 
-
+11 a Why does git diff now show no output?
+Before you added the file, git diff compared working directory ↔ last commit.
+After you staged the change, your working directory matches the staging area (no unstaged changes left).
+That’s why git diff now shows nothing — there are no uncommitted changes outside the staging area.
+b. How to see the staged diff
+To view the differences between the staging area ↔ last commit, you must use:
+git diff --cached
 
